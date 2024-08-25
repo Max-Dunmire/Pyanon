@@ -24,3 +24,13 @@ body{
     height: 40px;
     background-color: cornsilk;
 }
+
+#title{
+    position: absolute;
+    top: -5px;
+    left: 8px;
+    z-index: 1;
+    margin: 0px;
+    font-size: 2.5em;
+    font-family: 'Courier New', Courier, monospace;
+}

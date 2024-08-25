@@ -2,6 +2,25 @@ body{
     background-color: cornflowerblue;
 }
 
-.paragraphs:hover{
-    background-color: rgb(79, 129, 221);
+#login{
+    position: absolute;
+    top: 10px;
+    right: 30px;
+}
+
+#l{
+    background-color: rgb(86, 134, 223);
+}
+
+#c{
+    background-color: whitesmoke;
+}
+
+#box{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    height: 40px;
+    background-color: cornsilk;
 }

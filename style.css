@@ -2,6 +2,19 @@ body{
     background-color: cornflowerblue;
 }
 
+a:link { 
+    text-decoration: none; 
+  } 
+a:visited { 
+    text-decoration: none; 
+  } 
+a:hover { 
+    text-decoration: none; 
+  } 
+a:active { 
+    text-decoration: none; 
+  }
+
 #login{
     position: absolute;
     top: 8px;
@@ -10,13 +23,15 @@ body{
 
 #l{
     background-color: rgb(86, 134, 223);
-    border-radius: 5px;
+    border-radius: 8px;
+    border-color: rgb(70, 114, 196);
     font-size: 1em;
 }
 
 #c{
     background-color: whitesmoke;
-    border-radius: 5px;
+    border-radius: 8px;
+    border-color: rgb(227, 224, 224);
     font-size: 1em;
 }
 
